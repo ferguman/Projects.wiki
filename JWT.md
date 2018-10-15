@@ -11,7 +11,12 @@ authorized to upload images.
 
 | claim     | Interpretation    | fop useage                                      |
 |---------------------------------------------------------------------------------|
-|iss        | Issuer            | The device id (a guid) of the requesting system.|                                                                             
+|iss        | Issuer            | The device id (a guid) of the requesting system.|   
+
+<table>
+<th>claim</th><th>interpretation</th><th>fop useage</th>
+<td>iss</td><td>Issuer</td><td>The device id (a guid) of the requesting system</td>
+</table>                                                                          
 
 
 
