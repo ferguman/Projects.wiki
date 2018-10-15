@@ -9,19 +9,17 @@ This document describes the required content of JWT claims.
 Make sure the organization, device, etc data is consistent and the organization is                                   
 authorized to upload images. 
 
-| claim     | Interpretation    | fop useage                                      |
-|---------------------------------------------------------------------------------|
-|iss        | Issuer            | The device id (a guid) of the requesting system.|   
+
 
 <table>
-<th>claim</th><th>interpretation</th><th>fop useage</th>
-<td>iss</td><td>Issuer</td><td>The device id (a guid) of the requesting system</td>
-</table>                                                                          
-
-
-
-
-                                                                      
+<tr>
+<th>claim</th><th>interpretation</th><th>fop useage</th></tr>
+<tr>
+<td>iss</td><td>Issuer</td><td>The id (a guid) of the requester. The system could be a device (e.g. fopd) or it could be a service (e.g /upload).</td></tr>
+<tr>
+<td>aud</td><td>Audience</td><td>Identifies the id (a guid) of the system that the claim is being sent to.</td></tr>
+</table>    
+                                                                                                                                 
 # Here are the JWT claims. Check the latest code as this info will no doubt go out of date.                           
 #   'iss':device_id,           #Issuer -> This mvp is the issuer. Use it's secret key to authenticate.                
 #   'aud':fop_jose_id,         #Audience -> identifie the cloud provider that will receive this claim.                
