@@ -9,9 +9,9 @@ This document describes the required content of JWT claims.
 Make sure the organization, device, etc data is consistent and the organization is                                   
 authorized to upload images. 
 
-| claim     | Interpretation    | fop useage                                                                  |
-|-------------------------------------------------------------------------------------------------------------|
-|iss        | Issuer            | The device id (a guid) of the requesting system.                            |                                                                             
+| claim     | Interpretation    | fop useage                                      |
+|---------------------------------------------------------------------------------|
+|iss        | Issuer            | The device id (a guid) of the requesting system.|                                                                             
 
 
 
