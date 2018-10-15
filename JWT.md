@@ -4,12 +4,12 @@ The fop infrastructure needs a secure way for sub-components to send stateless r
 
 This document describes the required content of JWT claims.
 
-# Image Upload JWT Claims
+[[RFC7519 - JWT Spec|https://tools.ietf.org/html/rfc7519#section-4.1.7]]
 
-Make sure the organization, device, etc data is consistent and the organization is                                   
-authorized to upload images. 
+# fop JWT Claims
 
-
+All fop claims follow the semantics indicated in the table below.  Some claims depend upon the service that is 
+requested. See the sections beneath the following table for further details.
 
 <table>
 <tr>
@@ -18,20 +18,33 @@ authorized to upload images.
 <td>iss</td><td>Issuer</td><td>The id (a guid) of the requester. The system could be a device (e.g. fopd) or it could be a service (e.g /upload).</td></tr>
 <tr>
 <td>aud</td><td>Audience</td><td>Identifies the id (a guid) of the system that the claim is being sent to.</td></tr>
+<tr>
+<td>exp</td><td>Expiration Time</td><td></td></tr>
+<tr>
+<td>sub</td><td>Subject</td><td>varies by fop service</td></tr>
+<tr>
+<td>nbf</td><td>Not Before Time</td><td></td></tr>
+<tr>
+<td>iat</td><td>Issue Time</td><td></td></tr>
+<tr>
+<td>jti</td><td>JWT ID</td><td>Set to a random GUID value.</td></tr>
+<tr>
+<td>file_hash</td><td>varies by fop service</td><td></td></tr>
+<tr>
+<td>file_dt</td><td>File Date</td><td>varies by fop service</td></tr>
 </table>    
-                                                                                                                                 
-# Here are the JWT claims. Check the latest code as this info will no doubt go out of date.                           
-#   'iss':device_id,           #Issuer -> This mvp is the issuer. Use it's secret key to authenticate.                
-#   'aud':fop_jose_id,         #Audience -> identifie the cloud provider that will receive this claim.                
-#   'exp':issue_time + 60,     #Expiration Time                                                                       
-#   'sub':camera_device_id,    #Subject -> This mvp's camera is the subject                                           
-#   'nbf':issue_time - 60,     #Not Before Time                                                                       
-#   'iat':issue_time,          #Issued At                                                                             
-#   'jti':str(uuid4()),        #JWT ID -> Don't accept duplicates by jti                                              
-#   'sig_key_id':hmac_secret_key_id                                                                                   
-#   'file_hash':file_hash,                                                                                            
-#   'file_dt': file_datetime                                                                                          
-#                                                                                                                     
 
+# Image Upload JWT Claims
+Make sure the organization, device, etc data is consistent and the organization is                                   
+authorized to upload images.
 
- 
+<table>
+<tr>
+<th>claim</th><th>interpretation</th><th>fop useage</th></tr>
+<tr>
+<td>sub</td><td>Subject</td><td>The camera id (a guid) of the camera that created the image</td></tr>
+<tr>
+<td>file_hash</td><td>File Hash</td><td></td></tr>
+<tr>
+<td>file_dt</td><td>File Date</td><td>Datetime of image file creation</td></tr>
+</table>    
