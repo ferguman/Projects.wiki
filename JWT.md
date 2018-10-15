@@ -15,7 +15,7 @@ requested. See the sections beneath the following table for further details.
 <tr>
 <th>claim</th><th>interpretation</th><th>fop useage</th></tr>
 <tr>
-<td>iss</td><td>Issuer</td><td>The id (a guid) of the requester. The system could be a device (e.g. fopd) or it could be a service (e.g /upload).</td></tr>
+<td>iss</td><td>Issuer</td><td>The id (a guid) of the requester. The system could be a device (e.g. fopd) or it could be a service (e.g /upload). Use the id to find the secret key that should be used to authenticate.</td></tr>
 <tr>
 <td>aud</td><td>Audience</td><td>Identifies the id (a guid) of the system that the claim is being sent to.</td></tr>
 <tr>
