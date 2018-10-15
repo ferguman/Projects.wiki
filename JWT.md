@@ -14,7 +14,7 @@ authorized to upload images.
 |iss        | Issuer            | The device id (a guid) of the requesting system.                            |                                                                             
 
 
-|           |                   |                                                                             |
+
 
                                                                       
 # Here are the JWT claims. Check the latest code as this info will no doubt go out of date.                           
