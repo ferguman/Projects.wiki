@@ -50,7 +50,7 @@ authorized to upload images.
 </table>    
 
 # Image Download JWT Claim
-table>
+<table>
 <tr>
 <th>cam_id</th><th>Camera Id</th><th>Identifies the camera that took that image that is being requested.</th></tr>
 <tr>
