@@ -8,8 +8,7 @@ This document describes the required content of JWT claims.
 
 # fop JWT Claims
 
-All fop claims follow the semantics indicated in the table below.  Some claims depend upon the service that is 
-requested. See the sections beneath the following table for further details.
+All fop JWT claim sets shall contain the claims listed in the table below.  Additional claims are necessary depending upon the nature of the fop JWT. These additional claims are defined in the sections that follow this one.
 
 <table>
 <tr>
@@ -21,17 +20,11 @@ requested. See the sections beneath the following table for further details.
 <tr>
 <td>exp</td><td>Expiration Time</td><td></td></tr>
 <tr>
-<td>sub</td><td>Subject</td><td>varies by fop service</td></tr>
-<tr>
 <td>nbf</td><td>Not Before Time</td><td></td></tr>
 <tr>
 <td>iat</td><td>Issue Time</td><td></td></tr>
 <tr>
 <td>jti</td><td>JWT ID</td><td>Set to a random GUID value.</td></tr>
-<tr>
-<td>file_hash</td><td>varies by fop service</td><td></td></tr>
-<tr>
-<td>file_dt</td><td>File Date</td><td>varies by fop service</td></tr>
 </table>    
 
 # Image Upload JWT Claim
@@ -54,6 +47,7 @@ authorized to upload images.
 <tr>
 <th>claim</th><th>interpretation</th><th>fop useage</th></tr>
 <tr>
+<td>sub</td><td>Subject</td><td>Not used</td></tr><tr>
 <td>cam_id</td><td>Camera Id</td><td>Identifies the camera that took the image that is being requested.</td></tr>
 <tr>
 <td>org_id</td><td>Organization Id</td><td>Identifies the organization associated with the camera. The system must enforce the rule that the organization is associated with the camera and must refuse requests where this situation does not obtain.</td></tr>
