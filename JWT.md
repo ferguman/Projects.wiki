@@ -42,6 +42,8 @@ authorized to upload images.
 <tr>
 <th>claim</th><th>interpretation</th><th>fop useage</th></tr>
 <tr>
+<th>claim</th><th>interpretation</th><th>fop useage</th></tr>
+<tr>
 <td>sub</td><td>Subject</td><td>The camera id (a guid) of the camera that created the image</td></tr>
 <tr>
 <td>file_hash</td><td>File Hash</td><td></td></tr>
