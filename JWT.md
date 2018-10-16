@@ -34,7 +34,7 @@ requested. See the sections beneath the following table for further details.
 <td>file_dt</td><td>File Date</td><td>varies by fop service</td></tr>
 </table>    
 
-# Image Upload JWT Claims
+# Image Upload JWT Claim
 Make sure the organization, device, etc data is consistent and the organization is                                   
 authorized to upload images.
 
@@ -47,4 +47,12 @@ authorized to upload images.
 <td>file_hash</td><td>File Hash</td><td></td></tr>
 <tr>
 <td>file_dt</td><td>File Date</td><td>Datetime of image file creation</td></tr>
+</table>    
+
+# Image Download JWT Claim
+table>
+<tr>
+<th>cam_id</th><th>Camera Id</th><th>Identifies the camera that took that image that is being requested.</th></tr>
+<tr>
+<td>org_id</td><td>Organization Id</td><td>Identifies the Organization associated with the camera. The system should enforce the rule that the Organization must be associated with teh Camera and must refuse requests where this situation does not obtain.</td></tr>
 </table>    
