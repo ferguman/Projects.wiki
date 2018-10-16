@@ -54,7 +54,7 @@ authorized to upload images.
 <tr>
 <th>claim</th><th>interpretation</th><th>fop useage</th></tr>
 <tr>
-<th>cam_id</th><th>Camera Id</th><th>Identifies the camera that took that image that is being requested.</th></tr>
+<td>cam_id</td><td>Camera Id</td><td>Identifies the camera that took that image that is being requested.</td></tr>
 <tr>
 <td>org_id</td><td>Organization Id</td><td>Identifies the Organization associated with the camera. The system should enforce the rule that the Organization must be associated with teh Camera and must refuse requests where this situation does not obtain.</td></tr>
 </table>    
