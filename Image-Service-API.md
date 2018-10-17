@@ -1,5 +1,6 @@
 # Introduction
-The fop image exposes services for uploading and downloading images.
+
+The fop image service exposes endpoints for uploading and downloading images.
 
 # Image Download
 
