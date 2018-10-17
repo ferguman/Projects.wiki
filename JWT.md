@@ -1,6 +1,6 @@
 # Introduction
 
-The fop infrastructure needs a secure way for sub-components to send stateless requests to other sub-components. For example the image upload application exposes image upload and download functionality.  The image upload application can be found within the [[fws|https://github.com/ferguman/fws]] project.   These requests need to be secure.  JWT is used to provide this security specifically providing authentication of the requests.  
+The fop infrastructure needs a secure way for sub-components to send stateless requests to other sub-components. For example the image upload application exposes image upload and download functionality.  The image upload application can be found within the [[fws|https://github.com/ferguman/fws]] project.   These requests need to be secure.  JWT is used to provide this security, specifically providing authentication of the requests.  
 
 This document describes the required content of JWT claims.
 
