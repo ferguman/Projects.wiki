@@ -2,11 +2,19 @@
 
 The fop image service exposes endpoints for uploading and downloading images.
 
+# Image Upload
+
+## Request
+
+   - URL: https://[server_url]/data/up
+   - Authentication: JWT token in the Authorization header (e.g. 'AUTHORIZATION':'BEARER [JWT]')
+   - Parameters - the parameters are contained in the JWT token. See [[JWT]] for details. 
+
 # Image Download
 
 ## Request
 
-   - URL: https://[server_url]/upload/gi
+   - URL: https://[server_url]/upload/gi (TODO: replace with ../data/down)
    - Authentication: JWT token in the Authorization header (e.g. 'AUTHORIZATION':'BEARER [JWT]')
    - Parameters - the parameters are contained in the JWT token. See [[JWT]] for details.
 
