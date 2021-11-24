@@ -3,3 +3,6 @@ https://www.dialog-semiconductor.com/products/greenpak/low-power-low-cost-forgef
 
 # Microcontroller boards
 https://github.com/hydromisc/hydromisc
+
+# IoT dashboards
+https://docs.umh.app/docs/concepts/node-red-in-industrial-iot/
