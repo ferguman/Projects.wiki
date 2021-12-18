@@ -1,2 +1,4 @@
 [Resources](Resources)
 
+[Sensors](Sensors)
+
